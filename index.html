@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nka Makgoka | Computer Systems Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Home">
+        <svg class="logo-knight" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M10 35 C10 35 8 30 10 26 C7 24 6 20 8 17 C10 14 14 12 14 9 C14 9 16 7 20 8 C24 9 26 13 24 16 C28 16 30 19 29 23 C28 27 25 28 25 28 L30 35 Z" fill="currentColor" opacity="0.9"/>
+          <circle cx="17" cy="11" r="2" fill="#1a1a1a"/>
+        </svg>
+        <span class="logo-text">Nka<em>.</em></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"          class="nav-link">Home</a></li>
+        <li><a href="#about"         class="nav-link">About</a></li>
+        <li><a href="#experience"    class="nav-link">Experience</a></li>
+        <li><a href="#skills"        class="nav-link">Skills</a></li>
+        <li><a href="#projects"      class="nav-link">Projects</a></li>
+        <li><a href="#certifications"class="nav-link">Certs</a></li>
+        <li><a href="#contact"       class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-nav">Open to Work</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="chess-bg" aria-hidden="true">
+      <div class="chess-grid" id="chess-grid"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="chess-dot"></span>
+          <span>Computer Systems Engineering · TUT · IBM Z Ambassador</span>
+        </div>
+
+        <h1 class="hero-name">
+          <span class="name-line">Nka</span>
+          <span class="name-line accent-gold">Makgoka</span>
+        </h1>
+
+        <div class="hero-role">
+          <span class="role-prefix">I build </span>
+          <span class="typed-wrap">
+            <span id="typed"></span><span class="typed-cursor">_</span>
+          </span>
+        </div>
+
+        <p class="hero-bio">
+          Motivated Computer Systems Engineering student with strong foundations in Linux
+          administration, Network Systems, C++, and digital logic. Proven leadership as an
+          IBM Z Student Ambassador. Like chess, I think several moves ahead.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <span>Get In Touch</span>
+          </a>
+          <a href="Nka_Makgoka_CV.pdf" download="Nka_Makgoka_CV.pdf" class="btn btn-download">
+            <i class="fa-solid fa-download"></i>
+            <span>Download CV</span>
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/Nkabuzile" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://za.linkedin.com/in/nka-makgoka" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:makgokagodcliff@gmail.com" class="social-link" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="knight-stage">
+          <div class="knight-board">
+            <div class="board-grid"></div>
+          </div>
+          <div class="knight-piece">
+            <svg viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="knight-svg">
+              <path d="M20 110 C20 110 15 90 22 78 C12 72 10 58 16 48 C22 38 34 32 34 22 C34 22 40 14 52 16 C64 18 70 30 65 40 C76 40 82 52 79 64 C76 76 68 80 68 80 L80 110 Z" fill="url(#knightGrad)" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+              <circle cx="44" cy="24" r="5" fill="#1a1a1a"/>
+              <defs>
+                <linearGradient id="knightGrad" x1="10" y1="14" x2="80" y2="110" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#d4af37"/>
+                  <stop offset="100%" stop-color="#9d7e1c"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="float-card card-a">
+            <i class="fa-solid fa-server"></i>
+            <span>IBM Z Ambassador</span>
+          </div>
+          <div class="float-card card-b">
+            <i class="fa-solid fa-chess-knight"></i>
+            <span>Chess &amp; Strategy</span>
+          </div>
+          <div class="float-card card-c">
+            <i class="fa-brands fa-linux"></i>
+            <span>Linux LPIC 1 &amp; 2</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cta" aria-label="Scroll down">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>01 — About</span>
+      </div>
+      <h2 class="section-title">The Mind <span>Behind the Board</span></h2>
+
+      <div class="about-grid">
+        <div class="about-portrait">
+          <div class="portrait-frame">
+            <div class="portrait-inner">
+              <img src="nka-profile.jpg" alt="Nka Makgoka" class="portrait-photo" />
+            </div>
+            <div class="portrait-border"></div>
+          </div>
+          <blockquote class="chess-quote">
+            <span class="quote-mark">"</span>
+            Every complex system is just a series of well-planned moves.
+            <span class="quote-mark">"</span>
+          </blockquote>
+          <a href="Nka_Makgoka_CV.pdf" download="Nka_Makgoka_CV.pdf" class="btn btn-download btn-download-block">
+            <i class="fa-solid fa-download"></i>
+            <span>Download CV</span>
+          </a>
+        </div>
+
+        <div class="about-content">
+          <p class="about-lead">
+            I'm <strong>Nka Makgoka</strong>, a final year <strong>Computer Systems Engineering</strong>
+            student at the <strong>Tshwane University of Technology (TUT)</strong> — and a passionate
+            chess player who brings the same strategic depth to engineering.
+          </p>
+          <p>
+            I have strong foundations in Linux administration, Network Systems, C++, and digital logic.
+            I'm experienced in academic tutoring, robotics system troubleshooting, and Mainframe computing —
+            including IBM Z environments and HPC infrastructure.
+          </p>
+          <p>
+            As a proven <strong>IBM Z Student Ambassador</strong>, I've developed leadership, communication,
+            and problem-solving skills that go beyond the classroom. Chess taught me to think ahead and
+            adapt under pressure. Engineering taught me to build. Together they define how I approach every problem.
+          </p>
+          <p>
+            I'm actively seeking an <strong>ICT/engineering internship</strong> to apply my technical knowledge
+            in real-world projects, contribute to network systems and design, and gain industry experience.
+          </p>
+
+          <!-- Education timeline inside About -->
+          <div class="edu-block">
+            <h3 class="edu-heading"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <strong>Tshwane University of Technology</strong>
+                <span class="edu-period">2022 – Present</span>
+                <p>Computer Systems Engineering</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <strong>Khulisa Academy</strong>
+                <span class="edu-period">2020 – 2021</span>
+                <p>System Analysis — NQF 5</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-val">4+</span>
+              <span class="stat-lbl">Years Studying</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-val">IBM</span>
+              <span class="stat-lbl">Z Ambassador</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-val">6</span>
+              <span class="stat-lbl">Certifications</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-primary">
+              <span>Let's Talk</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#projects" class="btn btn-ghost">See Projects</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>02 — Experience</span>
+      </div>
+      <h2 class="section-title">Moves <span>Played Professionally</span></h2>
+      <p class="section-sub">Real-world roles where I've applied and grown my engineering skills.</p>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-title-wrap">
+                <h3>International Connector Intern</h3>
+                <span class="tl-period">June 2026 – August 2026</span>
+              </div>
+              <span class="tl-badge">Internship</span>
+            </div>
+            <ul class="tl-list">
+              <li>Conducted research to identify ideas for improving and strengthening the program.</li>
+              <li>Evaluated the company website against modern AI, SEO, UX, and digital standards.</li>
+              <li>Provided actionable recommendations for program and website improvement.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Research</span><span>UX</span><span>SEO</span><span>AI Evaluation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-title-wrap">
+                <h3>System Engineer Trainee</h3>
+                <span class="tl-period">February 2020 – November 2021</span>
+              </div>
+              <span class="tl-badge tl-badge-green">Trainee</span>
+            </div>
+            <p class="tl-org"><i class="fa-solid fa-building"></i> Khulisa Academy, Bryanston</p>
+            <ul class="tl-list">
+              <li>Engaged in comprehensive HPC training, parallel processing, and performance optimization.</li>
+              <li>Participated in CHPC Cluster Build and collaborated on a computing cluster.</li>
+              <li>Completed hybrid training and challenging coursework.</li>
+              <li>Coordinated project processes and pursued industry certifications.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>HPC</span><span>Linux</span><span>Cluster Computing</span><span>Performance Optimization</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>03 — Skills</span>
+      </div>
+      <h2 class="section-title">My <span>Arsenal</span></h2>
+      <p class="section-sub">
+        A broad engineering foundation — the pieces I command across every board.
+      </p>
+
+      <div class="skills-grid">
+
+        <div class="skill-card" data-delay="0">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap"><i class="fa-solid fa-code"></i></div>
+            <span class="skill-piece" aria-hidden="true">♟</span>
+          </div>
+          <h3>Programming Languages</h3>
+          <ul class="skill-list">
+            <li>C / C++</li>
+            <li>Python (Intro)</li>
+            <li>SQL</li>
+            <li>HTML &amp; CSS</li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-delay="80">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap"><i class="fa-brands fa-linux"></i></div>
+            <span class="skill-piece" aria-hidden="true">♜</span>
+          </div>
+          <h3>Systems Administration</h3>
+          <ul class="skill-list">
+            <li>Linux (LPIC 1 &amp; 2)</li>
+            <li>Windows Server 2016</li>
+            <li>Active Directory</li>
+            <li>IBM Z / Mainframe</li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-delay="160">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap"><i class="fa-solid fa-network-wired"></i></div>
+            <span class="skill-piece" aria-hidden="true">♝</span>
+          </div>
+          <h3>Networking</h3>
+          <ul class="skill-list">
+            <li>Network Configuration</li>
+            <li>Troubleshooting</li>
+            <li>TCP/IP Protocols</li>
+            <li>Digital Logic</li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-delay="240">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap"><i class="fa-solid fa-database"></i></div>
+            <span class="skill-piece" aria-hidden="true">♞</span>
+          </div>
+          <h3>Tools &amp; Technologies</h3>
+          <ul class="skill-list">
+            <li>GitHub</li>
+            <li>SQL Server</li>
+            <li>Microsoft Excel (Advanced)</li>
+            <li>Data Visualization Tools</li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-delay="320">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap"><i class="fa-solid fa-server"></i></div>
+            <span class="skill-piece" aria-hidden="true">♛</span>
+          </div>
+          <h3>HPC &amp; Mainframe</h3>
+          <ul class="skill-list">
+            <li>HPC Training &amp; Parallel Processing</li>
+            <li>IBM Z Concepts &amp; Architecture</li>
+            <li>CHPC Cluster Build</li>
+            <li>C/C on z/OS</li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-delay="400">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap"><i class="fa-solid fa-chess-king"></i></div>
+            <span class="skill-piece" aria-hidden="true">♚</span>
+          </div>
+          <h3>Core Strengths</h3>
+          <ul class="skill-list">
+            <li>Problem Solving &amp; Strategic Thinking</li>
+            <li>Team Leadership</li>
+            <li>Academic Tutoring</li>
+            <li>Event &amp; Project Coordination</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>04 — Projects</span>
+      </div>
+      <h2 class="section-title">Moves <span>Played</span></h2>
+      <p class="section-sub">
+        Academic and personal projects — each one a calculated move forward.
+      </p>
+
+      <div class="projects-grid">
+
+        <article class="project-card project-featured" data-delay="0">
+          <div class="featured-badge">
+            <i class="fa-solid fa-chess-king"></i>
+            <span>Capstone</span>
+          </div>
+          <div class="project-header">
+            <div class="project-icon-wrap"><i class="fa-solid fa-house-signal"></i></div>
+            <div class="project-num">01</div>
+          </div>
+          <h3>Smart House System</h3>
+          <p>Final year capstone project designing and implementing a Smart House System — integrating embedded hardware, sensors, and automation logic across a complete engineering design cycle.</p>
+          <div class="project-tags">
+            <span>Embedded</span><span>IoT</span><span>Automation</span><span>Capstone</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-type">Final Year Project · 2026</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-delay="80">
+          <div class="project-header">
+            <div class="project-icon-wrap"><i class="fa-solid fa-conveyor-belt-boxes"></i></div>
+            <div class="project-num">02</div>
+          </div>
+          <h3>Conveyor Belt System</h3>
+          <p>Built and programmed a conveyor belt system using a PLC (Programmable Logic Controller), applying industrial automation principles and ladder logic programming.</p>
+          <div class="project-tags">
+            <span>PLC</span><span>Automation</span><span>Industrial</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-type">Hardware · Automation</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-delay="160">
+          <div class="project-header">
+            <div class="project-icon-wrap"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="project-num">03</div>
+          </div>
+          <h3>Personal Portfolio Website</h3>
+          <p>Designed and developed this personal portfolio website using HTML and CSS — showcasing technical skills, projects, and professional experience in a clean, modern layout.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-type">Web Development</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-delay="0">
+          <div class="project-header">
+            <div class="project-icon-wrap"><i class="fa-solid fa-server"></i></div>
+            <div class="project-num">04</div>
+          </div>
+          <h3>CHPC Cluster Build</h3>
+          <p>Participated in the CHPC Cluster Build project — collaborating on the design and assembly of a high-performance computing cluster with parallel processing configuration.</p>
+          <div class="project-tags">
+            <span>HPC</span><span>Linux</span><span>Cluster</span><span>Parallel Computing</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-type">HPC · Systems</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-delay="80">
+          <div class="project-header">
+            <div class="project-icon-wrap"><i class="fa-solid fa-globe"></i></div>
+            <div class="project-num">05</div>
+          </div>
+          <h3>Website Audit &amp; Optimisation</h3>
+          <p>As an International Connector Intern, evaluated a company website against modern AI, SEO, UX, and digital standards — delivering a structured improvement report.</p>
+          <div class="project-tags">
+            <span>SEO</span><span>UX Audit</span><span>AI Standards</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-type">Digital Strategy · 2026</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-delay="160">
+          <div class="project-header">
+            <div class="project-icon-wrap"><i class="fa-solid fa-robot"></i></div>
+            <div class="project-num">06</div>
+          </div>
+          <h3>Robotics System Troubleshooting</h3>
+          <p>Applied diagnostic and repair skills to robotics systems — identifying hardware and software faults, isolating failure points, and restoring operational performance.</p>
+          <div class="project-tags">
+            <span>Robotics</span><span>Diagnostics</span><span>Embedded</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-type">Robotics · Systems</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section class="certifications section" id="certifications">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>05 — Certifications</span>
+      </div>
+      <h2 class="section-title">Badges <span>Earned</span></h2>
+      <p class="section-sub">
+        Industry-recognised credentials that validate my technical depth.
+      </p>
+
+      <div class="certs-grid">
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-brands fa-linux"></i></div>
+          <div class="cert-body">
+            <h3>Linux LPIC 1 &amp; 2</h3>
+            <p>Professional Linux administration and advanced system configuration certification.</p>
+          </div>
+          <div class="cert-issuer">LPI</div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-sailboat"></i></div>
+          <div class="cert-body">
+            <h3>IBM Agile Explorer</h3>
+            <p>Foundational Agile mindset, practices, and methodologies as applied by IBM teams.</p>
+          </div>
+          <div class="cert-issuer">IBM</div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-server"></i></div>
+          <div class="cert-body">
+            <h3>IBM Z Concepts</h3>
+            <p>Core concepts of IBM Z mainframe architecture, operations, and ecosystem.</p>
+          </div>
+          <div class="cert-issuer">IBM</div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-medal"></i></div>
+          <div class="cert-body">
+            <h3>IBM Z Advanced Badges</h3>
+            <p>Advanced-level IBM Z skills across multiple discipline areas and specialisations.</p>
+          </div>
+          <div class="cert-issuer">IBM</div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+          <div class="cert-body">
+            <h3>C/C on z/OS for C Programmers</h3>
+            <p>Writing and running C/C programs in an IBM z/OS mainframe environment.</p>
+          </div>
+          <div class="cert-issuer">IBM</div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-brands fa-python"></i></div>
+          <div class="cert-body">
+            <h3>Introduction to Programming (Python)</h3>
+            <p>Foundations of Python programming — syntax, data structures, and problem solving.</p>
+          </div>
+          <div class="cert-issuer">IBM</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CHESS BANNER ========== -->
+  <section class="chess-banner" aria-hidden="true">
+    <div class="banner-board">
+      <div class="banner-pieces">
+        <span class="bp bp1">♔</span>
+        <span class="bp bp2">♕</span>
+        <span class="bp bp3">♖</span>
+        <span class="bp bp4">♗</span>
+        <span class="bp bp5">♘</span>
+        <span class="bp bp6">♙</span>
+      </div>
+    </div>
+    <div class="banner-text">
+      <p>"The engineer, like the chess grandmaster, sees the whole board — and plans the endgame first."</p>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>06 — Contact</span>
+      </div>
+      <h2 class="section-title">Your <span>Next Move</span></h2>
+      <p class="section-sub">
+        I'm open to internships, graduate roles, and meaningful collaborations. Make your move.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-left">
+          <div class="contact-info">
+
+            <div class="contact-item">
+              <div class="contact-icon-wrap"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-detail">
+                <span class="contact-label">Email</span>
+                <a href="mailto:makgokagodcliff@gmail.com" class="contact-value contact-link">makgokagodcliff@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-wrap"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-detail">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+27723776514" class="contact-value contact-link">(+27) 72 377 6514</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-wrap"><i class="fa-brands fa-github"></i></div>
+              <div class="contact-detail">
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/Nkabuzile" target="_blank" rel="noopener noreferrer" class="contact-value contact-link">github.com/Nkabuzile</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-wrap"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="contact-detail">
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://za.linkedin.com/in/nka-makgoka" target="_blank" rel="noopener noreferrer" class="contact-value contact-link">linkedin.com/in/nka-makgoka</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-wrap"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-detail">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Pretoria, South Africa</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-wrap"><i class="fa-solid fa-building-columns"></i></div>
+              <div class="contact-detail">
+                <span class="contact-label">University</span>
+                <span class="contact-value">Tshwane University of Technology</span>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://github.com/Nkabuzile" target="_blank" rel="noopener noreferrer" class="csocial" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://za.linkedin.com/in/nka-makgoka" target="_blank" rel="noopener noreferrer" class="csocial" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:makgokagodcliff@gmail.com" class="csocial" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+27723776514" class="csocial" aria-label="Phone">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+            <a href="https://wa.me/27723776514" target="_blank" rel="noopener noreferrer" class="csocial csocial-wa" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+
+          <div class="mini-board" aria-hidden="true">
+            <div class="mini-board-grid" id="mini-board"></div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="email" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Internship Opportunity" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Send Message</span>
+          </button>
+          <p class="form-wa-hint">
+            <i class="fa-solid fa-circle-info"></i>
+            Your message goes directly to Nka's inbox — no account needed.
+          </p>
+          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-left">
+        <a href="#home" class="nav-logo" aria-label="Back to top">
+          <svg class="logo-knight" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M10 35 C10 35 8 30 10 26 C7 24 6 20 8 17 C10 14 14 12 14 9 C14 9 16 7 20 8 C24 9 26 13 24 16 C28 16 30 19 29 23 C28 27 25 28 25 28 L30 35 Z" fill="currentColor" opacity="0.8"/>
+          </svg>
+          <span class="logo-text">Nka<em>.</em></span>
+        </a>
+        <p>Computer Systems Engineering · TUT · Pretoria</p>
+      </div>
+      <div class="footer-center">
+        <p>&copy; 2026 Nka Makgoka. All rights reserved.</p>
+      </div>
+      <div class="footer-right">
+        <a href="#home" class="back-top" aria-label="Back to top">
+          <i class="fa-solid fa-chevron-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
